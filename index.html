@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucky Raj - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <nav id="home">
+    <div class="profile_name">
+      Lucky Raj
+      <div class="contact_info">luckyraj.dev@example.com</div>
+    </div>
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#projects">Project Details</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </div>
+  </nav>
+
+  <!-- About Me -->
+  <section id="about-me" class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Developer avatar" class="profile_image" />
+    <div>
+      <h1>Hi, I'm Lucky Raj!</h1>
+      <p>
+        I am a Computer Science undergraduate focused on web development and AI/ML.
+        I build responsive single-page applications using HTML5, CSS3, and JavaScript,
+        and I enjoy turning practical ideas into clean, user-friendly projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills (5 skills with logos) -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="all_skills">
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo" />
+        <h6>HTML5</h6>
+        <p>1 year experience</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 logo" />
+        <h6>CSS3</h6>
+        <p>1 year experience</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo" />
+        <h6>JavaScript</h6>
+        <p>1 year experience</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo" />
+        <h6>Python</h6>
+        <p>1 year experience</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git logo" />
+        <h6>Git</h6>
+        <p>1 year experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Project Details</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Text Analysis &amp; Word Counter</h3>
+        <ul>
+          <li>Built a Python tool for case-insensitive word frequency, sentence, and character counting with unit tests.</li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>Simple Interest Calculator</h3>
+        <ul>
+          <li>Created an interactive web calculator using HTML, CSS, and JavaScript with dynamic range slider updates.</li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>Single Page Portfolio Website</h3>
+        <ul>
+          <li>Designed a responsive portfolio showcasing skills, projects, and live user recommendations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendations -->
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="all_recommendations" id="all_recommendations">
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Lucky learns quickly and writes clean, well-structured code. He stays calm while debugging and collaborates effectively on team tasks.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Working with Lucky on front-end features was smooth and reliable. He pays close attention to layout clarity and user experience.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Strong foundational skills in HTML, CSS, JavaScript, and Python. Always eager to improve and deliver polished results on time.
+        <span>&#8221;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Add a Recommendation Form -->
+  <section id="contact">
+    <div class="flex_center">
+      <fieldset>
+        <legend class="introduction">Leave a Recommendation</legend>
+        <input type="text" id="rec_name" placeholder="Name (Optional)" /> <br />
+        <textarea id="new_recommendation" cols="50" rows="6" placeholder="Message"></textarea>
+        <div class="flex_center">
+          <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+        </div>
+      </fieldset>
+    </div>
+  </section>
+
+  <!-- Working Home Icon -->
+  <div class="iconbutton">
+    <a href="#home" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="white" width="32px">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- Confirmation Popup -->
+  <div class="popup flex_center" id="popup">
+    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Checkmark" width="40" />
+    <h3>Thanks for leaving a recommendation!</h3>
+    <button onclick="showPopup(false)">Ok</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
